@@ -23,13 +23,13 @@ A modern, bilingual (**English** default / **Arabic** toggle) Progressive Web Ap
 
 ## 🚀 Getting Started
 
-### 1. Clone & Install Dependencies
 
+### 1. Clone & Install Dependencies
 ```bash
 git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
 cd YOUR_REPO_NAME
 npm install
-
+```
 
 2. Configure Environment Variables
 Create a .env.local file in the root directory and add your Supabase credentials:
