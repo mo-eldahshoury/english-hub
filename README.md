@@ -1,4 +1,4 @@
-# Mr. Sayed – English Educational Portal
+# Mr – English Educational Portal
 
 A modern, bilingual (**English** default / **Arabic** toggle) Progressive Web App (PWA) built with **Next.js (App Router)**, **Tailwind CSS**, and **Supabase** for English teacher **Mr. Sayed**, covering students from **Grade 1 Primary through Grade 3 Preparatory**.
 
