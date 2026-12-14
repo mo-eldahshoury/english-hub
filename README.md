@@ -2,7 +2,7 @@
 
 A modern, bilingual (**English** default / **Arabic** toggle) Progressive Web App (PWA) built with **Next.js (App Router)**, **Tailwind CSS**, and **Supabase** for English teacher **Mr. Sayed**, covering students from **Grade 1 Primary through Grade 3 Preparatory**.
 
-## ✨ Key Features
+## ✨ Key Features 
 
 - **Bilingual Experience (`EN` / `AR`):** Defaults to English (`LTR`) with an instant Navbar language switcher (`EN` / `AR`) that persists user preference in `localStorage` and switches layout direction (`LTR` / `RTL`) seamlessly.
 - **Full Grade Coverage & Term Structure:** Organized across **Grade 1 Primary to Grade 3 Preparatory**, with dedicated **Term 1** and **Term 2** tabs, item counters, and filtering.
